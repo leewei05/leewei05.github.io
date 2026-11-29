@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://leewei.co/</loc>
-    <lastmod>2026-02-13T10:42:11-06:00</lastmod>
-  </url><url>
-    <loc>https://leewei.co/blog/</loc>
-    <lastmod>2026-02-13T10:42:11-06:00</lastmod>
-  </url><url>
     <loc>https://leewei.co/blog/llvm-constraint/</loc>
-    <lastmod>2025-04-14T13:21:15-07:00</lastmod>
+    <lastmod>2025-10-10T13:20:17-06:00</lastmod>
   </url><url>
     <loc>https://leewei.co/blog/cs6950/</loc>
-    <lastmod>2025-04-13T10:34:52-07:00</lastmod>
+    <lastmod>2026-01-09T22:20:53-07:00</lastmod>
   </url><url>
     <loc>https://leewei.co/posts/</loc>
     <lastmod>2024-08-18T13:34:54+02:00</lastmod>
   </url><url>
+    <loc>https://leewei.co/</loc>
+    <lastmod>2026-11-28T20:33:20-08:00</lastmod>
+  </url><url>
     <loc>https://leewei.co/categories/</loc>
+  </url><url>
+    <loc>https://leewei.co/blog/</loc>
+    <lastmod>2024-09-21T01:57:06-06:00</lastmod>
   </url><url>
     <loc>https://leewei.co/tags/</loc>
   </url>
